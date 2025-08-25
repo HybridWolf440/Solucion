@@ -1,0 +1,81 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  text-align: left;
+  margin: 0;
+  padding: 0;
+  background-color: #e3f2fd;
+}
+
+.logo {
+  margin-top: 30px;
+}
+
+h2 {
+  margin-top: 15px;
+  color: #2c3e50;
+  font-size: 2rem;
+}
+
+p {
+  color: #7f8c8d;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.universidades {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.universidad {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.universidad:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.universidad img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.universidad button {
+  background-color: #F2E205;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: background 0.3s, transform 0.3s;
+  margin-top: 15px;
+}
+
+.universidad button:hover {
+  background-color: #2980b9;
+  transform: scale(1.05);
+}
+
+.universidad button:disabled {
+  background-color: #bdc3c7;
+  cursor: not-allowed;
+}
+
+.contador {
+  font-size: 20px;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #34495e;
+}
